@@ -43,7 +43,7 @@ public class BankAccount {
         return true;
     }
 
-    public doubledsv getBalance() {
+    public double getBalance() {
         return balance;
     }
 
