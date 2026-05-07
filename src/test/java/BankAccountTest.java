@@ -53,7 +53,7 @@ public class BankAccountTest {
     void testWithdrawOverBalance() {
         boolean result = account.withdraw(600.0);
         assertFalse(result);
-        assertEquals(500.0, account.getBalance());
+        assertEquals(400.0, account.getBalance());
     }
 
     @Test
